@@ -4,7 +4,7 @@ setlocal EnableExtensions EnableDelayedExpansion
 title Gym Manager Launcher
 cd /d "%~dp0"
 
-set "APP_DIR=%~dp0gym_manager"
+set "APP_DIR=%~dp0"
 if not exist "%APP_DIR%\server.py" (
     echo [ERROR] Could not find "%APP_DIR%\server.py".
     echo Make sure START.bat is in the repository root folder.
